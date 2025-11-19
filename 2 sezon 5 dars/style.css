@@ -1,0 +1,76 @@
+body {
+    background: #101220;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hub {
+    background-color: #BFAFF2;
+}
+
+select {
+    padding: 10px;
+    border-radius: 20px;
+    border-color: red;
+    background-color: #232028;
+    color: white;
+}
+
+option {
+    background-color: white;
+    color: blue;
+}
+
+.b {
+    width: 325px;
+    /* height: 532px; */
+    text-align: center;
+    background-color: #232028;
+    border-radius: 20px;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 20px 40px;
+    border-radius: 20px;
+    background-color: #BFAFF2;
+}
+
+h1 {
+    color: white;
+
+}
+
+p {
+    color: white;
+}
+
+.card img{
+    position: relative;
+    top: 30px;
+}
+footer{
+display: flex;
+justify-content:  space-between;
+align-items: center;
+}
+a{
+text-decoration: none;
+color: white;
+
+
+}
